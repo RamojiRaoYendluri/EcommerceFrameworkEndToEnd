@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="RamojiRaoYendluri.TestComponents.Listners"/>
+  </listeners>
+  <test thread-count="5" parallel="tests" name="ErrorValidationsTestingwithTwoTestsinsideIt(failed)" verbose="0">
+    <classes>
+      <class name="RamojiRaoYendluri.Tests.ErrorValidations">
+        <methods>
+          <include name="quitOrClose"/>
+          <include name="productPageError"/>
+          <include name="LoginPageErrors"/>
+          <include name="startBrowser"/>
+        </methods>
+      </class> <!-- RamojiRaoYendluri.Tests.ErrorValidations -->
+    </classes>
+  </test> <!-- ErrorValidationsTestingwithTwoTestsinsideIt(failed) -->
+  <test thread-count="5" parallel="tests" name="RealTestingUsingPOM(failed)" verbose="0">
+    <classes>
+      <class name="RamojiRaoYendluri.Tests.RealTestUsingPOM">
+        <methods>
+          <include name="quitOrClose"/>
+          <include name="TotalRealTestnotErrorvalidation"/>
+          <include name="orderHistoryCheck"/>
+          <include name="startBrowser"/>
+        </methods>
+      </class> <!-- RamojiRaoYendluri.Tests.RealTestUsingPOM -->
+    </classes>
+  </test> <!-- RealTestingUsingPOM(failed) -->
+</suite> <!-- Failed suite [Suite] -->
